@@ -19,6 +19,8 @@ One run handles about 5,000 words of rule text. If your request is larger, the a
 
 What the Skill Needs to Function Well (in order of priority)
 
+Much of what the skill needs will be available to an internet-connected LLM, depending on how robustly your state shares this information online.  Here are the details:
+
 * Relevant administrative code text (mandatory)
 * Statutes and session laws (mandatory)
 * State register or bulletin (preferred, if you want the report to reflect what the agency has said about these rules)
