@@ -31,7 +31,7 @@ It is your responsibility to ensure compliance with relevant laws and organizati
 
 How to Improve the Skill
 
-You can reduce token usage and improve results by creating your own version of this skill with specific enhancements. For instance, you can tell the skill where to find a reliable copy of your administrative code, give the skill a short-form summary of your state’s Administrative Procedure Act, or identify specific regulatory reform priorities or comparator states. 
+You can reduce token usage and improve results by creating your own version of this skill with specific enhancements. For instance, you can tell the skill where to find a reliable copy of your administrative code, give the skill a short-form summary of your state’s Administrative Procedure Act, connect your skill to a reliable database of legal sources, or identify specific regulatory reform priorities or comparator states. 
 
 License and Feedback
 
