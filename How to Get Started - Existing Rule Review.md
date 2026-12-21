@@ -1,8 +1,8 @@
-Getting Started: State Regulatory Reform Existing Rule Review Skill
+Getting Started: Existing Rule Review Skill
 
 What the Skill Does
 
-The skill is a set of written instructions for an artificial intelligence (AI) assistant. You name part of your state’s administrative code (ideally under 5,000 words). The assistant then reads the rules and related law, web content, guidance, and forms; checks the public record; and compares other states. It returns a Word report that summarizes the rule, ranks reform opportunities, and identifies broken cross-references and other errors. The report is a starting point for experts, not legal advice or a firm set of recommendations.
+The skill is a set of written instructions for an artificial intelligence (AI) assistant. You name part of your state’s administrative code (ideally under 5,000 words). The assistant then reads the rules and related law, web content, guidance, and forms; checks the public record; and compares other states and jurisdictions. It returns a Word report that summarizes the rule, ranks reform opportunities, and identifies broken cross-references and other errors. The report is a starting point for experts, not legal advice or a firm set of recommendations.
 
 How to Install the Skill
 
