@@ -1,4 +1,4 @@
-# Getting Started: Proposed Rule Review Skill
+# Getting Started: Proposed Rule Burden Review Skill
 
 ## What the Skill Does
 
