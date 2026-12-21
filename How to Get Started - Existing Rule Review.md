@@ -6,16 +6,12 @@ The skill is a set of written instructions for an artificial intelligence (AI) a
 
 How to Install the Skill
 
-The skill is a folder that holds one file, SKILL.md. The folder follows the open Agent Skills format, which more than one AI tool supports.
-Claude: Turn on file creation and web search in Settings. Then upload the skill folder as a zip file under Skills or Plugins.
-ChatGPT: Skills are in beta. A workspace owner must turn skills on in workspace settings. After that, users can upload the skill.
-Other tools: Any tool that can search the web and create Word files can follow the instructions. If a tool does not support skills, attach SKILL.md to the chat and ask the assistant to follow it.
-Menus change often, so check your tool’s help pages.
+Upload the .zip file to an approved/compliant Commercial GenAI tool.  The tool has been tested in Claude and Gemini (Antigravity).  
 
 How to Use the Skill
 
-Start a new chat and name the rules in your state’s own terms. For example: “Use the state regulatory reform review skill on Minnesota Rules, parts 3100.5100 to 3100.5300 (dental professional development). Our priority is reducing burden on small practices. The current rule text is attached.”
-One run handles about 5,000 words of rule text. If your request is larger, the assistant offers narrower options for you to choose from. In testing, a run took about 10 to 15 minutes from request to report. A run likely uses more of your usage allowance if you do not upload the regulations directly.
+Start a new chat and ask the AI to review a rule using the skill.  For example: “Use the existing rule review skill on Minnesota Rules, parts 3100.5100 to 3100.5300 (dental professional development). Our priority is reducing burden on small practices. The current rule text is attached.”
+One run handles about 5,000 words of rule text. If your request is larger, the assistant may offer narrower options for you to choose from. In testing, a run took about 10 to 15 minutes from request to report. A run likely uses more of your usage allowance if you do not upload the regulations directly.
 
 What the Skill Needs to Function Well (in order of priority)
 
@@ -38,4 +34,4 @@ You can reduce token usage and improve results by creating your own version of t
 License and Feedback
 
 License: This skill is dedicated to the public domain under the Creative Commons CC0 1.0 Universal Public Domain Dedication. You may use, share, and adapt this skill for any purpose, free of charge, without asking permission or giving credit. https://creativecommons.org/publicdomain/zero/1.0/
-Feedback: This skill was last updated by [placeholder] on [date].  Send feedback to [].
+Version: This skill was last updated by Danny Fischler on 12/21/2026. 
