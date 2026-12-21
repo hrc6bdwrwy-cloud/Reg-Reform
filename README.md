@@ -1,1 +1,1 @@
-This repository collects public domain skills for regulatory review.
+This repository contains a few public domain skills for regulatory review.
